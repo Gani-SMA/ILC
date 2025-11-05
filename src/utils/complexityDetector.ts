@@ -153,7 +153,7 @@ export function analyzeComplexity(query: string): ComplexityAnalysis {
   const recommendLawyer = complexityScore >= 40;
 
   // Adjust urgency based on complexity
-  if (complexityScore >= 70 && urgencyLevel !== "emergency") {
+  if (complexityScore >= 70) {
     urgencyLevel = "high";
   } else if (complexityScore >= 40 && urgencyLevel === "low") {
     urgencyLevel = "medium";

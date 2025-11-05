@@ -58,7 +58,7 @@ const Auth = () => {
     if (!validation.success) {
       toast({
         title: "Validation Error",
-        description: validation.error.issues[0].message,
+        description: validation.error.issues[0]?.message || "Invalid input",
         variant: "destructive",
       });
       return;
@@ -122,7 +122,7 @@ const Auth = () => {
     if (!validation.success) {
       toast({
         title: "Validation Error",
-        description: validation.error.issues[0].message,
+        description: validation.error.issues[0]?.message || "Invalid input",
         variant: "destructive",
       });
       return;
